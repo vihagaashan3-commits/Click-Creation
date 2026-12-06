@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bone: #e9e6df;
+  --color-paper: #f4f2ec;
+  --color-ink: #16150f;
+  --color-ink-2: #232118;
+  --color-verm: #f13a17;
+  --color-vermlt: #ff5a36;
+  --color-cobalt: #2438ff;
+  --color-cobaltlt: #8b96ff;
+  --color-smoke: #716e63;
+  --color-red: #ff0000;
+
+  --font-display: "Syne", "Avenir Next", sans-serif;
+  --font-body: "Space Grotesk", "Helvetica Neue", sans-serif;
+  --font-accent: "Instrument Serif", Georgia, serif;
+
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-spin-slow: spin-slow 14s linear infinite;
+  --animate-blink: blink 1.2s steps(2, start) infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes spin-slow {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-bone text-ink font-body antialiased;
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 64px;
+}
+
+::selection {
+  background: var(--color-verm);
+  color: var(--color-bone);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bone);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink);
+  border: 2px solid var(--color-bone);
+  border-radius: 8px;
+}
+
+/* Hide native cursor only on precise pointers — custom cursor takes over */
+@media (pointer: fine) {
+  * {
+    cursor: none !important;
+  }
+}
+
+@utility text-stroke-ink {
+  -webkit-text-stroke: 1.5px var(--color-ink);
+  color: transparent;
+}
+@utility text-stroke-soft {
+  -webkit-text-stroke: 1.2px color-mix(in srgb, var(--color-ink) 35%, transparent);
+  color: transparent;
+}
+@utility text-stroke-bone {
+  -webkit-text-stroke: 1.5px color-mix(in srgb, var(--color-bone) 65%, transparent);
+  color: transparent;
+}
+
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 96;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
