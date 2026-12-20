@@ -18,7 +18,12 @@ export const projects: Project[] = [
     sector: "Fintech",
     description:
       "A mobile banking concept designed to make everyday finances feel calm, clear and easy to navigate.",
-    deliverables: ["UX Strategy", "iOS & Android UI", "Design System", "Motion Prototypes"],
+    deliverables: [
+      "UX Strategy",
+      "iOS & Android UI",
+      "Design System",
+      "Motion Prototypes",
+    ],
     focus: "Clear everyday finance",
     accent: "#2438ff",
     image: "/images/work-nova.jpg",
@@ -30,7 +35,12 @@ export const projects: Project[] = [
     sector: "Music",
     description:
       "A record label identity concept combining bold typography, striking color and expressive print design.",
-    deliverables: ["Brand Identity", "Vinyl Art Direction", "Poster Series", "Print Production"],
+    deliverables: [
+      "Brand Identity",
+      "Vinyl Art Direction",
+      "Poster Series",
+      "Print Production",
+    ],
     focus: "A distinctive visual identity",
     accent: "#f13a17",
     image: "/images/work-krush.jpg",
@@ -42,19 +52,29 @@ export const projects: Project[] = [
     sector: "Climate Tech",
     description:
       "A climate-tech dashboard and website concept that turns complex information into a clear, engaging story.",
-    deliverables: ["Marketing Site", "Dashboard UI", "Data Visualization", "Front-end Build"],
+    deliverables: [
+      "Marketing Site",
+      "Dashboard UI",
+      "Data Visualization",
+      "Front-end Build",
+    ],
     focus: "Data made approachable",
     accent: "#3d7a2a",
     image: "/images/work-terra.jpg",
   },
   {
-    id: "mochi",
-    title: "Mochi & Co.",
+    id: "Ayu",
+    title: "Ayu Beauty care",
     category: "Graphic Design",
-    sector: "Food & Beverage",
+    sector: "Cosmetics",
     description:
-      "A playful snack packaging concept using custom lettering, cheerful colors and expressive illustration.",
-    deliverables: ["Packaging System", "Custom Lettering", "Illustration", "Retail Rollout"],
+      "A natural hair care packaging concept using custom Sinhala lettering, rich botanical greens and herbal leaf illustration.",
+    deliverables: [
+      "Packaging System",
+      "Custom Lettering",
+      "Illustration",
+      "Retail Rollout",
+    ],
     focus: "Packaging with personality",
     accent: "#f13a17",
     image: "/images/work-mochi.jpg",
@@ -66,7 +86,12 @@ export const projects: Project[] = [
     sector: "Health & Fitness",
     description:
       "A fitness app concept that turns workout data into a motivating and intuitive daily experience.",
-    deliverables: ["Product Design", "iOS UI", "Wearable Screens", "Design Tokens"],
+    deliverables: [
+      "Product Design",
+      "iOS UI",
+      "Wearable Screens",
+      "Design Tokens",
+    ],
     focus: "A more motivating workout",
     accent: "#f13a17",
     image: "/images/work-pulse.jpg",
@@ -78,7 +103,12 @@ export const projects: Project[] = [
     sector: "Editorial",
     description:
       "An editorial website concept bringing magazine-inspired typography and expressive layouts to the screen.",
-    deliverables: ["Editorial Design", "CMS Design", "Art Direction", "React Build"],
+    deliverables: [
+      "Editorial Design",
+      "CMS Design",
+      "Art Direction",
+      "React Build",
+    ],
     focus: "Editorial storytelling",
     accent: "#2438ff",
     image: "/images/work-arc.jpg",
@@ -100,7 +130,13 @@ export const services: Service[] = [
     tagline: "From strategy to ship",
     description:
       "Sites that load fast, read beautifully and are impossible to mistake for a template. Strategy, design and front-end build under one roof — no hand-offs, no lost-in-translation.",
-    deliverables: ["Marketing sites", "E-commerce", "Web apps", "Design systems", "Webflow / React builds"],
+    deliverables: [
+      "Marketing sites",
+      "E-commerce",
+      "Web apps",
+      "Design systems",
+      "Webflow / React builds",
+    ],
   },
   {
     index: "02",
@@ -108,7 +144,13 @@ export const services: Service[] = [
     tagline: "Identity with a spine",
     description:
       "Identities, campaigns and print with a point of view — from a logo that survives life as a favicon to a poster that stops traffic. If it gets printed, we obsess over the ink.",
-    deliverables: ["Brand identity", "Packaging", "Campaign art", "Editorial & print", "Custom lettering"],
+    deliverables: [
+      "Brand identity",
+      "Packaging",
+      "Campaign art",
+      "Editorial & print",
+      "Custom lettering",
+    ],
   },
   {
     index: "03",
@@ -116,7 +158,13 @@ export const services: Service[] = [
     tagline: "Products people keep",
     description:
       "Product design for iOS, Android and the web — interfaces people genuinely enjoy using, backed by systems your developers will enjoy building on. Research first, pixels second.",
-    deliverables: ["UX research & flows", "iOS / Android UI", "Prototyping", "Design tokens", "Usability testing"],
+    deliverables: [
+      "UX research & flows",
+      "iOS / Android UI",
+      "Prototyping",
+      "Design tokens",
+      "Usability testing",
+    ],
   },
   {
     index: "04",
@@ -124,7 +172,13 @@ export const services: Service[] = [
     tagline: "The difference-maker",
     description:
       "The gap between a page and an experience. We choreograph how your product moves, reveals and responds — because the feel is the brand, not the logo.",
-    deliverables: ["Micro-interactions", "Scroll choreography", "Lottie animation", "Brand motion language", "3D & WebGL"],
+    deliverables: [
+      "Micro-interactions",
+      "Scroll choreography",
+      "Lottie animation",
+      "Brand motion language",
+      "3D & WebGL",
+    ],
   },
 ];
 
